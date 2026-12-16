@@ -1,5 +1,5 @@
 context:
-  version: "0.5.0"
+  version: "1.0.0"
   build_number: 0
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/jupyter-xeus/xeus-sql/archive/${{ version }}.tar.gz
-  sha256: d9257b243c0c251513b7f82270ade1210544ce1bc5d43e185ba87b806ab9d5bb
+  sha256: 6be686404dc23c0c74a458e457f740321a27fc971bc416a3c8c852c66a083537
 
 build:
   number: ${{ build_number }}
